@@ -12,12 +12,14 @@
     "docker:build": "docker-compose build --no-cache",
     "docker:logs": "docker-compose logs -f",
     "docker:clean": "docker-compose down -v --rmi local",
-    "start": "concurrently \"npm run docker:up\" \"sleep 5 && npm run dev\""
+    "start": "concurrently \"npm run docker:up\" \"sleep 5 && npm run dev\"",
+    "zip": "npm run build && node scripts/zip-theme.js"
   },
   "devDependencies": {
+    "@inquirer/prompts": "^8.0.2",
     "@tailwindcss/cli": "^4.0.0",
-    "tailwindcss": "^4.0.0",
+    "browser-sync": "^3.0.0",
     "concurrently": "^9.1.0",
-    "browser-sync": "^3.0.0"
+    "tailwindcss": "^4.0.0"
   }
 }

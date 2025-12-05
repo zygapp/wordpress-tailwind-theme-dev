@@ -87,6 +87,7 @@ npm run dev
 | `npm run docker:clean` | コンテナ・ボリューム・イメージ・DBを完全削除 |
 | `npm run dev` | Tailwind watch + BrowserSync |
 | `npm run build` | 本番用CSS生成（minify） |
+| `npm run zip` | テーマをzip化（dist/に出力） |
 | `npm start` | Docker起動 + 開発サーバー一括起動 |
 
 ## 開発フロー
@@ -135,6 +136,20 @@ PHPファイル内でTailwindクラスを使用：
     }
 }
 ```
+
+### テーマのzip化
+
+```bash
+# 対話形式でテーマを選択してzip化
+npm run zip
+
+# テーマを直接指定
+npm run zip -- starter-theme
+```
+
+複数のテーマがある場合、矢印キーで選択できる対話型メニューが表示されます。
+
+出力先: `dist/{theme-name}-{version}.zip`
 
 ## トラブルシューティング
 

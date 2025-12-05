@@ -4,6 +4,7 @@ package-lock.json
 
 # Build output
 wp/themes/starter-theme/assets/css/style.css
+dist/
 
 # Database
 db/.ht*
