@@ -84,6 +84,7 @@ npm run dev
 | `npm run docker:up` | コンテナを起動 |
 | `npm run docker:down` | コンテナを停止 |
 | `npm run docker:logs` | コンテナログを表示 |
+| `npm run docker:clean` | コンテナ・ボリューム・イメージ・DBを完全削除 |
 | `npm run dev` | Tailwind watch + BrowserSync |
 | `npm run build` | 本番用CSS生成（minify） |
 | `npm start` | Docker起動 + 開発サーバー一括起動 |
@@ -167,8 +168,7 @@ docker exec wp-tailwind-dev ls -la /var/www/html/wp-content/database/
 ### 完全リセット
 
 ```bash
-docker-compose down -v
-rm -rf db/*
+npm run docker:clean
 npm run docker:build
 npm run docker:up
 ```
