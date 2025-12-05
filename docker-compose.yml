@@ -1,0 +1,22 @@
+services:
+  wordpress:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wp-tailwind-dev
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: ""
+      WORDPRESS_DB_USER: ""
+      WORDPRESS_DB_PASSWORD: ""
+      WORDPRESS_DB_NAME: ""
+    volumes:
+      - wp-data:/var/www/html
+      - ./wp/themes:/var/www/html/wp-content/themes
+      - ./db:/var/www/html/wp-content/database
+      - ./wp/config/wp-config.php:/var/www/html/wp-config.php
+    restart: unless-stopped
+
+volumes:
+  wp-data:

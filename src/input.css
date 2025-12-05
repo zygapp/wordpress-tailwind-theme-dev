@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* WordPress theme source files */
+@source "../wp/themes/starter-theme/**/*.php";
+
+/* Custom theme styles */
+@layer components {
+  .btn {
+    @apply inline-flex items-center px-4 py-2 rounded-lg font-medium transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
+  }
+
+  .container-narrow {
+    @apply max-w-4xl mx-auto px-4;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

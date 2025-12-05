@@ -1,0 +1,22 @@
+{
+  "name": "wordpress-tailwind-theme-dev",
+  "version": "1.0.0",
+  "description": "WordPress theme development with Tailwind CSS v4",
+  "scripts": {
+    "dev": "concurrently \"npm run tailwind:watch\" \"npm run browser-sync\"",
+    "tailwind:watch": "tailwindcss -i ./src/input.css -o ./wp/themes/starter-theme/assets/css/style.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./wp/themes/starter-theme/assets/css/style.css --minify",
+    "browser-sync": "browser-sync start --proxy \"localhost:8080\" --files \"wp/themes/**/*.php, wp/themes/**/*.css\"",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:build": "docker-compose build --no-cache",
+    "docker:logs": "docker-compose logs -f",
+    "start": "concurrently \"npm run docker:up\" \"sleep 5 && npm run dev\""
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0",
+    "concurrently": "^9.1.0",
+    "browser-sync": "^3.0.0"
+  }
+}
