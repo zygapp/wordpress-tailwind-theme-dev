@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(mkdir:*)"
+      "Bash(mkdir:*)",
+      "Bash(git config:*)",
+      "Bash(npm install)",
+      "Bash(npm run docker:build:*)",
+      "Bash(npm run docker:up:*)"
     ],
     "deny": [],
     "ask": []
