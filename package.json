@@ -1,7 +1,9 @@
 {
   "name": "wordpress-tailwind-theme-dev",
   "version": "1.0.0",
-  "description": "WordPress theme development with Tailwind CSS v4",
+  "description": "Tailwind CSS v4 + Docker + WordPress + SQLite による爆速テーマ開発環境",
+  "author": "k.kato <kato@zyg.jp>",
+  "license": "MIT",
   "scripts": {
     "dev": "concurrently \"npm run tailwind:watch\" \"npm run browser-sync\"",
     "tailwind:watch": "tailwindcss -i ./src/input.css -o ./wp/themes/starter-theme/assets/css/style.css --watch",
